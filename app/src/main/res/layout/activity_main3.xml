@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 최상위 부모는 반드시 ScrollView여야 합니다 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <!-- 버튼 20개 배치 -->
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 1" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 2" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 3" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 4" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 5" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 6" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 7" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 8" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 9" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 10" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 11" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 12" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 13" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 14" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 15" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 16" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 17" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 18" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 19" android:layout_marginBottom="10dp" />
+        <Button android:layout_width="match_parent" android:layout_height="100dp" android:text="버튼 20" />
+
+    </LinearLayout>
+</ScrollView>
